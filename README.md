@@ -1,2 +1,2 @@
 # .github
-Introduction to cyio-libs, A coming soon organization that collects Cython, asyncio, pure python and low level libraries inspired by aio-libs 
+A collection of high-quality pure python, async I/O and concurrency and low level libraries (inspired by aio-libs). First packages coming soon.
